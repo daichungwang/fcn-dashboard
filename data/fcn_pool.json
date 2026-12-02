@@ -7121,6 +7121,55 @@
   }
 },
   {
+  "date": "2026-11-24",
+  "fcn_id": "FCN816S 富邦",
+  "basket": [
+    "GOOG",
+    "NVDA",
+    "TSM"
+  ],
+  "tenor": 12,
+  "rate": 15.56,
+  "autocall": 100,
+  "strike": 68,
+  "ki": 50,
+  "eki": false,
+  "bank": "BNP",
+  "has_position": true,
+  "amt": 30000,
+  "currency": "USD",
+  "status": "active",
+  "tw_bank": "富邦",
+  "created_time": "2026-11-24T17:16",
+  "entry_time": "2026-11-24T17:16",
+  "exit_time": "",
+  "decision_flag": "manual",
+  "is_portfolio": true,
+  "note": "",
+  "entry_prices": {
+    "GOOG": 276.4831,
+    "NVDA": 154.2202,
+    "TSM": 349.2182
+  },
+  "maturity_time": "",
+  "has_ki_breach": false,
+  "first_ki_breach_time": "",
+  "early_exit_record": {
+    "GOOG": {
+      "hit": false,
+      "first_hit_time": ""
+    },
+    "NVDA": {
+      "hit": false,
+      "first_hit_time": ""
+    },
+    "TSM": {
+      "hit": false,
+      "first_hit_time": ""
+    }
+  }
+},
+  {
     "date": "2026-03-26",
     "fcn_id": "FCN901M 富邦",
     "basket": [
