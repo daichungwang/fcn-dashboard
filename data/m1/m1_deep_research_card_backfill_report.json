@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:47:19.235985Z",
+  "generated_at": "2026-12-07T08:32:30.473000Z",
   "mode": "detect_only_backfill_queue",
   "policy": {
     "deep_card_priority": true,
@@ -1383,7 +1383,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "XOM",
+      "symbol": "ROKU",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 56,
@@ -1397,7 +1397,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "O",
+      "symbol": "XOM",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 57,
@@ -1411,7 +1411,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "ABBV",
+      "symbol": "O",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 58,
@@ -1425,10 +1425,10 @@
       "skip_reason": null
     },
     {
-      "symbol": "BLK",
+      "symbol": "ABBV",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 60,
+      "source_order": 59,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -1439,7 +1439,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "JNJ",
+      "symbol": "BLK",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 61,
@@ -1453,7 +1453,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "KO",
+      "symbol": "JNJ",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 62,
@@ -1467,7 +1467,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "WMT",
+      "symbol": "KO",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 63,
@@ -1481,7 +1481,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "XLF",
+      "symbol": "WMT",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 64,
@@ -1495,10 +1495,10 @@
       "skip_reason": null
     },
     {
-      "symbol": "CVX",
+      "symbol": "XLF",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 66,
+      "source_order": 65,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -1509,7 +1509,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "DAL",
+      "symbol": "CVX",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 67,
@@ -1523,7 +1523,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "ELV",
+      "symbol": "DAL",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 68,
@@ -1537,7 +1537,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "OXY",
+      "symbol": "ELV",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 69,
@@ -1551,7 +1551,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "TXN",
+      "symbol": "OXY",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 70,
@@ -1565,7 +1565,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "HD",
+      "symbol": "TXN",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 71,
@@ -1579,10 +1579,24 @@
       "skip_reason": null
     },
     {
-      "symbol": "PYPL",
+      "symbol": "HD",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 72,
+      "in_pool30": false,
+      "in_candidate80": true,
+      "in_universe150": true,
+      "in_m1_stock_profile": false,
+      "in_m1_stock_profile_all": false,
+      "coverage_status": "missing_deep_card",
+      "queue_eligible": true,
+      "skip_reason": null
+    },
+    {
+      "symbol": "PYPL",
+      "source": "candidate80",
+      "priority_rank": 2,
+      "source_order": 73,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -1596,7 +1610,7 @@
       "symbol": "HCA",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 73,
+      "source_order": 74,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -1610,7 +1624,7 @@
       "symbol": "MDT",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 74,
+      "source_order": 75,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -1624,7 +1638,7 @@
       "symbol": "TWLO",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 75,
+      "source_order": 76,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -1638,7 +1652,7 @@
       "symbol": "IWM",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 76,
+      "source_order": 77,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -1652,20 +1666,6 @@
       "symbol": "MCD",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 77,
-      "in_pool30": false,
-      "in_candidate80": true,
-      "in_universe150": true,
-      "in_m1_stock_profile": false,
-      "in_m1_stock_profile_all": false,
-      "coverage_status": "missing_deep_card",
-      "queue_eligible": true,
-      "skip_reason": null
-    },
-    {
-      "symbol": "SQ",
-      "source": "candidate80",
-      "priority_rank": 2,
       "source_order": 78,
       "in_pool30": false,
       "in_candidate80": true,
@@ -1677,7 +1677,7 @@
       "skip_reason": null
     },
     {
-      "symbol": "DIA",
+      "symbol": "SQ",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 79,
@@ -1971,6 +1971,20 @@
       "skip_reason": null
     },
     {
+      "symbol": "DIA",
+      "source": "universe150",
+      "priority_rank": 3,
+      "source_order": 68,
+      "in_pool30": false,
+      "in_candidate80": false,
+      "in_universe150": true,
+      "in_m1_stock_profile": false,
+      "in_m1_stock_profile_all": false,
+      "coverage_status": "missing_deep_card",
+      "queue_eligible": true,
+      "skip_reason": null
+    },
+    {
       "symbol": "NFLX",
       "source": "universe150",
       "priority_rank": 3,
@@ -2087,20 +2101,6 @@
       "source": "universe150",
       "priority_rank": 3,
       "source_order": 110,
-      "in_pool30": false,
-      "in_candidate80": false,
-      "in_universe150": true,
-      "in_m1_stock_profile": false,
-      "in_m1_stock_profile_all": false,
-      "coverage_status": "missing_deep_card",
-      "queue_eligible": true,
-      "skip_reason": null
-    },
-    {
-      "symbol": "ROKU",
-      "source": "universe150",
-      "priority_rank": 3,
-      "source_order": 111,
       "in_pool30": false,
       "in_candidate80": false,
       "in_universe150": true,
@@ -3472,7 +3472,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "XOM",
+      "symbol": "ROKU",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 56,
@@ -3487,7 +3487,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "O",
+      "symbol": "XOM",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 57,
@@ -3502,7 +3502,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "ABBV",
+      "symbol": "O",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 58,
@@ -3517,10 +3517,10 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "BLK",
+      "symbol": "ABBV",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 60,
+      "source_order": 59,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -3532,7 +3532,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "JNJ",
+      "symbol": "BLK",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 61,
@@ -3547,7 +3547,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "KO",
+      "symbol": "JNJ",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 62,
@@ -3562,7 +3562,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "WMT",
+      "symbol": "KO",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 63,
@@ -3577,7 +3577,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "XLF",
+      "symbol": "WMT",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 64,
@@ -3592,10 +3592,10 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "CVX",
+      "symbol": "XLF",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 66,
+      "source_order": 65,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -3607,7 +3607,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "DAL",
+      "symbol": "CVX",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 67,
@@ -3622,7 +3622,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "ELV",
+      "symbol": "DAL",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 68,
@@ -3637,7 +3637,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "OXY",
+      "symbol": "ELV",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 69,
@@ -3652,7 +3652,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "TXN",
+      "symbol": "OXY",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 70,
@@ -3667,7 +3667,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "HD",
+      "symbol": "TXN",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 71,
@@ -3682,10 +3682,25 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "PYPL",
+      "symbol": "HD",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 72,
+      "in_pool30": false,
+      "in_candidate80": true,
+      "in_universe150": true,
+      "in_m1_stock_profile": false,
+      "in_m1_stock_profile_all": false,
+      "coverage_status": "missing_deep_card",
+      "queue_eligible": true,
+      "skip_reason": null,
+      "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
+    },
+    {
+      "symbol": "PYPL",
+      "source": "candidate80",
+      "priority_rank": 2,
+      "source_order": 73,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -3700,7 +3715,7 @@
       "symbol": "HCA",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 73,
+      "source_order": 74,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -3715,7 +3730,7 @@
       "symbol": "MDT",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 74,
+      "source_order": 75,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -3730,7 +3745,7 @@
       "symbol": "TWLO",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 75,
+      "source_order": 76,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -3745,7 +3760,7 @@
       "symbol": "IWM",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 76,
+      "source_order": 77,
       "in_pool30": false,
       "in_candidate80": true,
       "in_universe150": true,
@@ -3760,21 +3775,6 @@
       "symbol": "MCD",
       "source": "candidate80",
       "priority_rank": 2,
-      "source_order": 77,
-      "in_pool30": false,
-      "in_candidate80": true,
-      "in_universe150": true,
-      "in_m1_stock_profile": false,
-      "in_m1_stock_profile_all": false,
-      "coverage_status": "missing_deep_card",
-      "queue_eligible": true,
-      "skip_reason": null,
-      "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
-    },
-    {
-      "symbol": "SQ",
-      "source": "candidate80",
-      "priority_rank": 2,
       "source_order": 78,
       "in_pool30": false,
       "in_candidate80": true,
@@ -3787,7 +3787,7 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
-      "symbol": "DIA",
+      "symbol": "SQ",
       "source": "candidate80",
       "priority_rank": 2,
       "source_order": 79,
@@ -4102,6 +4102,21 @@
       "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
     },
     {
+      "symbol": "DIA",
+      "source": "universe150",
+      "priority_rank": 3,
+      "source_order": 68,
+      "in_pool30": false,
+      "in_candidate80": false,
+      "in_universe150": true,
+      "in_m1_stock_profile": false,
+      "in_m1_stock_profile_all": false,
+      "coverage_status": "missing_deep_card",
+      "queue_eligible": true,
+      "skip_reason": null,
+      "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
+    },
+    {
       "symbol": "NFLX",
       "source": "universe150",
       "priority_rank": 3,
@@ -4226,21 +4241,6 @@
       "source": "universe150",
       "priority_rank": 3,
       "source_order": 110,
-      "in_pool30": false,
-      "in_candidate80": false,
-      "in_universe150": true,
-      "in_m1_stock_profile": false,
-      "in_m1_stock_profile_all": false,
-      "coverage_status": "missing_deep_card",
-      "queue_eligible": true,
-      "skip_reason": null,
-      "recommended_action": "prepare sourced deep research card before updating m1_stock_profile.json"
-    },
-    {
-      "symbol": "ROKU",
-      "source": "universe150",
-      "priority_rank": 3,
-      "source_order": 111,
       "in_pool30": false,
       "in_candidate80": false,
       "in_universe150": true,
