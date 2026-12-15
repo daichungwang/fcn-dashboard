@@ -7272,6 +7272,60 @@
         "first_hit_time": ""
       }
     }
+  },
+  {
+    "date": "2026-12-09",
+    "fcn_id": "FCN005T 富邦",
+    "basket": [
+      "GOOG",
+      "COHR",
+      "TSM",
+      "NVDA"
+    ],
+    "tenor": 9,
+    "rate": 21.62,
+    "autocall": 100,
+    "strike": 60,
+    "ki": 50,
+    "eki": true,
+    "bank": "瑞士銀行",
+    "has_position": true,
+    "amt": 10000,
+    "currency": "USD",
+    "status": "active",
+    "tw_bank": "富邦",
+    "created_time": "2026-12-09T16:00",
+    "entry_time": "2026-12-09T16:00",
+    "exit_time": "",
+    "decision_flag": "manual",
+    "is_portfolio": true,
+    "note": "ISIN XS3559594653",
+    "entry_prices": {
+      "GOOG": 278.59,
+      "COHR": 240.76,
+      "TSM": 341.43,
+      "NVDA": 132.82
+    },
+    "maturity_time": "",
+    "has_ki_breach": false,
+    "first_ki_breach_time": "",
+    "early_exit_record": {
+      "GOOG": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "COHR": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "TSM": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "NVDA": {
+        "hit": false,
+        "first_hit_time": ""
+      }
+    }
   }
 ]
-
