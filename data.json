@@ -1,239 +1,239 @@
 {
-  "updated_at": "2026-12-16 09:35",
+  "updated_at": "2026-12-17 01:53",
   "summary": {
     "active_fcn_count": 24,
     "top_risk_code": "FCN710H",
     "worst_of": "ORCL",
-    "market_env": "觀望",
-    "main_conclusion": "今天較適合觀望或只做防守型 FCN，先避開高波動與風險集中的標的。"
+    "market_env": "保守做",
+    "main_conclusion": "今天可保守做 FCN，建議以 TSM / MSFT 為主，避免進攻型標的過重。"
   },
   "morning_brief": {
     "international_news": [
       {
-        "title": "Qatar LNG Tanker Damaged after Hormuz Strike",
-        "summary": "A second Qatari liquefied natural gas tanker was damaged by an unidentified object while transiting the Strai…",
-        "content": "A second Qatari liquefied natural gas tanker has been damaged by an unidentified object while transiting the Strait of Hormuz this month, as attacks against vessels escalate in the Middle East. The … [+1326 chars]｜分類：地緣政治｜解讀：地緣風險升高，需留意市場波動擴大",
+        "title": "After Albanese’s year of missed chances, he’s running out of runway",
+        "summary": "Anthony Albanese opened parliament in 2022 by urging colleagues not to ‘miss the chance’. Yet that’s all he s…",
+        "content": "Anthony Albanese opened the 47th Parliament on July 26, 2022, with a warning to his colleagues not to miss the chance. Youre not here for that long; none of us will be, said a visibly emotional prim… [+4427 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "18 Years Ago, Google Chrome Left Beta While Hotmail Users Had to Disguise It as Safari 3",
+        "summary": "On December 11, 2008, Google graduated its early Windows browser to version 1.0.154.36 while leaving webmail…",
+        "content": "TL;DR Google Chrome officially exited beta as a stable release identical to the prior developer build, minus one awkward omission: Hotmail still failed to recognize it, forcing testers to spoof Appl… [+5133 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "AI marketing for plumbers: how to get recommended by ChatGPT · OpenJetty",
+        "summary": "Ask AI for the best plumber and it reads \"best of\" lists. Ask about a water heater and it reads plumbers' own…",
+        "content": "Monday: pick three jobs and write three pages Water heater replacement, drain cleaning, sewer line, repipe, whatever pays. On each page: what you do, the brands you put in, whether you pull the perm… [+2413 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": true,
+        "impact_score": 0
+      },
+      {
+        "title": "Can You Really Catch Up on Missed Sleep? Here’s What Experts Say",
+        "summary": "Tired readers, you’re in the right place. There just might be a way to get rid of that sleep debt you’ve been…",
+        "content": "Skip to main content A Trusted Friend in a Complicated World Tired readers, youre in the right place. There just might be a way to get rid of that sleep debt youve been racking up. For years, I di… [+15935 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "China's Energy Singularity sustained plasma at 10 million degrees Celsius for 11,339 seconds",
+        "summary": "An image shows a Starlink Mini inside an Iranian military vehicle, raising questions about how Iran got acces…",
+        "content": "<ul><li>An American internet lifeline for protesters has surfaced inside an IRGC vehicle</li><li>Three specialists identified the terminal as SpaceX's compact Starlink Mini</li><li>Telegram administr… [+3685 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "One of the Biggest Sci-Fi Sagas of the Decade Is Stirring Up a Storm on Streaming, and It Is No Coincidence",
+        "summary": "Courtesy of Warner Bros. When it comes to sci-fi movies, there is one saga that is on everyone’s lips right n…",
+        "content": "When it comes to sci-fi movies, there is one saga that is on everyone’s lips right now as Denis Villeneuve prepares to bring his trilogy of Dune movies to a close with Dune: Part Three in cinemas thi… [+3627 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "California gas prices drop from staggering highs — but stand well above national average",
+        "summary": "The average cost of a gallon of regular gas in the Golden State stood at $5.19 Tuesday, a huge drop from the…",
+        "content": "California drivers are finally getting a break at the pump after months of skyrocketing gas prices, but still paying far more than a year ago and well above the US average. The average cost of a gal… [+6179 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "Arizona volleyball gets commitment from former Mississippi State MB Cassidy Cage",
+        "summary": "The first of at least three transfer commits has made her announcement",
+        "content": "The Arizona Wildcats need help all over the volleyball court next season. The additions have started with the commitment of former Mississippi State middle blocker Cassidy Cage. Cage did not play mu… [+3216 chars]｜分類：地緣政治｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "President Trump Closes G20 at Press Conference in Doral: ‘America Once Again Stands as the Undisputed Leader of the Wor…",
+        "summary": "President Donald Trump spoke at the closing press conference of the G20 Leaders’ Summit in Miami following tw…",
+        "content": "President Donald Trump spoke at the closing press conference of the G20 Leaders Summit in Miami following two packed days of meetings, a 70-mile trip to his Mar-a-Lago Estate on Monday night, and a s… [+2024 chars]｜分類：全球經濟｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "Boeing Cuts 835 Washington Jobs While Touting 7,000 Employees in India “and Growing”",
+        "summary": "Boeing is laying off 835 workers in Washington state while its own India website says the company employs abo…",
+        "content": "Boeings Renton factory in Washington state. Photo: SounderBruce / Wikimedia Commons (CC BY-SA 4.0) Boeing is laying off 835 workers in Washington state while its own India website says the company e… [+4426 chars]｜分類：全球經濟｜解讀：影響有限",
+        "affects_fcn": true,
+        "impact_score": 0
+      },
+      {
+        "title": "First-Year Digital Marketing Agency Benchmarks: The Reality of 2026 — Ritner Digital",
+        "summary": "What does a successful first-year marketing agency look like? Compare real 2026 agency results, SEO performan…",
+        "content": "An honest examination of first-year agency benchmarks, client acquisition, organic search performance and what other newly established marketing agencies reported achieving in 2026. Recently, I publ… [+50157 chars]｜分類：全球經濟｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "Trump, Xi Jinping hold talks after G20 Summit; AI safeguards, oil deal on agenda",
+        "summary": "Trump welcomed Xi Jinping in Florida after the G20 summit for talks on several issues. Artificial intelligenc…",
+        "content": "US President Donald Trump welcomed Chinese President Xi Jinping to his Trump National Doral resort in Florida on Tuesday (local time) for a bilateral dinner, with artificial intelligence, trade and s… [+4177 chars]｜分類：全球經濟｜解讀：地緣風險升高，需留意市場波動擴大",
         "affects_fcn": true,
         "impact_score": -1
-      },
-      {
-        "title": "Nearly 700-year-old Jewish mikveh unearthed in Portugal to gain national heritage status?",
-        "summary": "Discovered by chance during plumbing repairs, the remarkably preserved 14th-century ritual bath offers a rare…",
-        "content": "The city council of Coimbra, Portugal, has announced that it is considering a proposal to grant special protection and preservation status to an ancient mikveh, or Jewish ritual bath, discovered in t… [+1549 chars]｜分類：地緣政治｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Oil Slips as Global Surplus Prospects Outweigh Hormuz Risks",
-        "summary": "Oil prices slipped as traders navigated expectations of a global supply surplus next year and concerns over e…",
-        "content": "Oil prices slipped as traders navigated expectations of a global supply surplus next year and concerns over escalating attacks in the Middle East. This story appeared on wsj.com, 2026-12-15 09:11:00.｜分類：地緣政治｜解讀：地緣風險升高，需留意市場波動擴大",
-        "affects_fcn": true,
-        "impact_score": -1
-      },
-      {
-        "title": "How embarrassing: Warner Bros. Germany releases teaser for “The Lord of the Rings: The Hunt for Gollum” with a typo",
-        "summary": "A teaser for the long-awaited “The Lord of the Rings: The Hunt for Gollum” is finally here. Along with a firs…",
-        "content": "For devoted fans of Peter Jacksons Lord of the Rings trilogy, neither the rather artificial-looking Hobbit films nor Amazons The Rings of Power series quite recaptured what made those films feel so m… [+996 chars]｜分類：地緣政治｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Report: Finland's income inequality hits 30-year high, more children in poverty",
-        "summary": "An increasing number of children in Finland now live in low-income households, a trend which public health au…",
-        "content": "Income inequality is increasing in Finland, according to a report published on Tuesday by Statistics Finland. The number-crunching agency's analysis found that the average income of people in the lo… [+1709 chars]｜分類：地緣政治｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "agent-search-gateway added to PyPI",
-        "summary": "Local daemon and CLI for aggregated web and academic search and direct HTTP(S) URL fetching.",
-        "content": "agent-search-gateway is a local foreground daemon plus a thin CLI for aggregated keyword search, LLM and Agent search, academic discovery, and direct HTTP(S) URL fetching. The gateway keeps URL reco… [+95244 chars]｜分類：地緣政治｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "An Indian-origin doctor lost a young patient to a parasitic disease in India in the late 1980s; decades later, he is le…",
-        "summary": "An Indian-origin doctor lost a young patient to a parasitic disease in India in the late 1980s; decades later…",
-        "content": "A young boy arrived at an emergency room in India in the late 1980s with an enormously enlarged spleen. Abhay Satoskar, then a surgical intern at the beginning of his medical career, tried to save hi… [+4739 chars]｜分類：地緣政治｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Galaxy S27 Pro's FCC filing shows its camera design, CAD leak reveals its thickness",
-        "summary": "The Galaxy S27 Pro's camera design has been the subject of conflicting leaks for a while now. Today, Samsung'…",
-        "content": "The Galaxy S27 Pro's camera design has been the subject of conflicting leaks for a while now. Today, Samsung's FCC filing for the phone has turned up a detail that matches the renders that leaked bac… [+1504 chars]｜分類：地緣政治｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Professional commitments cannot be treated as optional: Punjab Kings co-owner Mohit Burman",
-        "summary": "Punjab Kings welcomed the BCCI’s restoration of ₹7 crore after Marco Jansen withdrew from the IPL, with co-ow…",
-        "content": "GOA: The Punjab Kings are pleased that the BCCI has restored ₹7 crore to their auction purse following South African pace-bowling allrounder Marco Jansen's shock retirement from the IPL. However, for… [+4858 chars]｜分類：全球經濟｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Assisted dying: in (further) defence of re-thinking the role of the doctor",
-        "summary": "By Sally Barker, Zoë Fritz and Alex Ruck Keene We have previously argued that designation of doctors as the n…",
-        "content": "By Sally Barker, Zoë Fritz and Alex Ruck Keene We have previously argued that designation of doctors as the necessary agents of assisted dying is conceptually problematic and have suggested that ass… [+3010 chars]｜分類：全球經濟｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "TVS Motor Company to invest ₹500 crore in Royal Challenges Bengaluru through Times Cricket LLP",
-        "summary": "TVS Motor to invest ₹500 crore in Times Cricket LLP for ~44.64% stake in Royal Challengers Bengaluru, marking…",
-        "content": "TVS Motor Company, part of TVS VENU, is investing in 500 crore in Times Cricket LLP, the investment vehicle through which the Times Group proposes to hold stake in Royal Challengers Bengaluru (RCB). … [+1838 chars]｜分類：全球經濟｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Laurus Labs market cap tops ₹1.5 trn; stock zooms 200% in 9 months",
-        "summary": "Laurus Labs: In the past month, the stock price of the company engaged in Contract Development and Manufactur…",
-        "content": "Laurus Labs: In the past month, the stock price of the company engaged in Contract Development and Manufacturing Organization business surged 27% on healthy outlook. Share price of Laurus Labs hit n… [+4835 chars]｜分類：全球經濟｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
       }
     ],
     "financial_news": [
       {
-        "title": "Rupiah slips as markets anticipate hawkish Fed policy",
-        "summary": "The rupiah weakened against the US dollar on Tuesday, losing 5 points, or 0.03 percent, to Rp18,438 per dolla…",
-        "content": "Jakarta (ANTARA) - The rupiah weakened against the US dollar on Tuesday, losing 5 points, or 0.03 percent, to Rp18,438 per dollar as of 10:07 a.m. Western Indonesia Time (WIB), from its previous clos… [+1527 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
+        "title": "Global Market Today: Asian stocks decline on Fed, AI trade concerns",
+        "summary": "Asian shares fell as US inflation revived Fed hike expectations, rattling tech investors. South Korean and Ja…",
+        "content": "Asian stocks fell as persistent US inflation raised prospects of further Federal Reserve interest-rate hikes, adding to concerns over the cost of data-center buildout driving the artificial-intellige… [+3265 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
         "affects_fcn": true,
         "impact_score": 1
       },
       {
-        "title": "Treasury yields steady as traders brace for wholesale inflation data",
-        "summary": "Treasury yields steadied as traders looked ahead to the latest producer price inflation print for November.",
-        "content": "Treasury yields steadied Tuesday as investors await the latest producer price inflation print for November for clearer insights into the domestic economic picture in the last full trading week of 202… [+1722 chars]｜分類：Fed / 利率｜解讀：利率上行可能壓抑科技股與 FCN 安全邊際",
-        "affects_fcn": true,
-        "impact_score": -1
-      },
-      {
-        "title": "Gold price prediction today: Where is gold headed? Check December 15, 2026 outlook",
-        "summary": "Gold price prediction today: Gold is expected to trade with a bearish bias amid choppy and volatile market co…",
-        "content": "Gold price prediction today: Gold may trade with a bearish bias as global cues remain unfavourable, says Praveen Singh, Head Currencies and Commodities, Mirae Asset ShareKhan. Here is his analysis an… [+6948 chars]｜分類：Fed / 利率｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "AI jitters bring FIIs to D-St, but can USD strength and bond yields derail inflows?",
-        "summary": "FII inflows into Indian equities have continued in December after November's record buying spree, supported b…",
-        "content": "FII buying has eased in December following Novembers record inflows, but continued purchases are helping Indian equities outperform global peers amid AI-related concerns. A strong dollar and rising b… [+5397 chars]｜分類：Fed / 利率｜解讀：影響有限",
-        "affects_fcn": true,
-        "impact_score": 0
-      },
-      {
-        "title": "Inside the harrowing experiments behind America’s cheap meat",
-        "summary": "This story is part of a series supported by Animal Charity Evaluators, which received a grant from EarthShare…",
-        "content": "This story is part of a series supported by Animal Charity Evaluators, which received a grant from EarthShare. Meat, dairy, and egg companies often advertise their products as “all natural.” But in r… [+14946 chars]｜分類：Fed / 利率｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Gold, copper, nickel: Why commodity prices dipped in 2026, and outlook 2027",
-        "summary": "The last 6 months have been more pronounced with lead prices dropping around 5 per cent (till December 14), n…",
-        "content": "It has been a forgetful 2026 for most commodities. While precious metals - gold and silver - have been hit the hardest with a fall of around 15 per cent and 40 per cent respectively in 2026, others s… [+3521 chars]｜分類：Fed / 利率｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Mission Unaccomplished: Inside the Mess Left in Iraq",
-        "summary": "Twenty-three years ago the spring skies over Baghdad were lit up by massive explosions that the Bush administ…",
-        "content": "Twenty-three years ago the spring skies over Baghdad were lit up by massive explosions that the Bush administration dubbed Shock and Awe. In March 2003, American troops invaded Iraq on a litany of l… [+10782 chars]｜分類：Fed / 利率｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "DMO raises N1.18tn, misses N2tn bond target",
-        "summary": "The DMO bond auction raised N1.18tn against a N2tn target, as weak demand for 2028, 2029 and 2030 bonds left…",
-        "content": "The Federal Government raised N1.18tn from its December 2026 bond auction, falling short of the N2tn target as investor demand remained subdued across most of the debt instruments offered. Data from… [+2541 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
+        "title": "Nigeria’s Eurobond yields climb on fed rate hike",
+        "summary": "Nigeria Eurobond yields rose 11 basis points to 7.93 per cent as weak demand and expected US rate hikes weigh…",
+        "content": "Nigerias sovereign Eurobond yields increased across most maturities in the international debt market as weak investor demand for dollar-denominated securities and expectations of further US interest … [+4187 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
         "affects_fcn": true,
         "impact_score": 1
       },
       {
-        "title": "DAST 2026.12.1",
-        "summary": "This release adds new scan checks, reduces TLS certificate false positives and fixes a number of bugs. New sc…",
-        "content": "This release adds new scan checks, reduces TLS certificate false positives and fixes a number of bugs. New scan checks Scans can now report these new issue types by default: <ul><li>GraphQL: Graph… [+1031 chars]｜分類：通膨 / 就業｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Crisis-hit SpiceJet extends flight cancellations till December 31",
-        "summary": "Crisis-hit SpiceJet has extended cancellation of scheduled flights till December 31, sources said on Tuesday.…",
-        "content": "Crisis-hit SpiceJet has extended cancellation of scheduled flights till December 31, sources said on Tuesday. The budget carrier, which has been struggling to raise funds to continue with operations… [+893 chars]｜分類：通膨 / 就業｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Russo Brothers rule out changing ‘Avengers: Secret Wars’ story based on ‘Doomsday’ criticism; Joe Russo says, 'We never…",
-        "summary": "The Russo Brothers have no plans to change the story of 'Avengers: Secret Wars' in response to criticism or a…",
-        "content": "The Russo Brothers have no plans to change the story of 'Avengers: Secret Wars' in response to criticism or audience reactions to 'Avengers: Doomsday'.Directors Joe and Anthony Russo have acknowledge… [+3271 chars]｜分類：通膨 / 就業｜解讀：影響有限",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "Small businesses have raises ready and jobs open. 88% of hiring owners say no one qualified applies - Fortune",
-        "summary": "Small businesses have raises ready and jobs open. 88% of hiring owners say no one qualified applies Fortune",
-        "content": "We use cookies and data, including IP addresses, to <ul><li>Deliver and maintain Google services</li><li>Track outages and protect against spam, fraud, and abuse</li><li>Measure audience engagement… [+1202 chars]｜分類：通膨 / 就業｜解讀：影響有限",
+        "title": "FG restates commitment to cut N1.79tn wheat import bill",
+        "summary": "The Federal Government has extended Project WHEAT-NESS to Jigawa State to boost local wheat production and cu…",
+        "content": "The Federal Government has reiterated its commitment to the countrys N1.79tn wheat import bill with the extension of the implementation of the 24-month wheat production intervention, Project WHEAT-NE… [+4475 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
         "affects_fcn": true,
+        "impact_score": 1
+      },
+      {
+        "title": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+        "summary": "A new 40% reserve concentration limit could steer Circle toward higher-yielding Treasurys while eroding one o…",
+        "content": "Circle and SoFi each held more than 80% of their stablecoin reserves with a single counterparty in October, but incoming US rules could change how much they earn on those reserves. A new US stableco… [+1676 chars]｜分類：Fed / 利率｜解讀：影響有限",
+        "affects_fcn": true,
+        "impact_score": 0
+      },
+      {
+        "title": "US producer prices fall less than expected as Bitcoin slides to $44K",
+        "summary": "Bitcoin fell nearly 4% as US producer prices declined less than expected, keeping a January Fed rate hike in…",
+        "content": "US producer prices fell less than expected in November, adding to concerns that the Federal Reserve could raise interest rates again in January to curb inflation as Bitcoin slipped below $45,000 on T… [+3960 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
+        "affects_fcn": true,
+        "impact_score": 1
+      },
+      {
+        "title": "What the repo rate hike means for India Inc",
+        "summary": "Corporates need to protect margins, maintain liquidity buffers and brace for higher cost of capital going ahe…",
+        "content": "The Reserve Bank of Indias (RBI) decision on December 04, 2026, to raise the policy repo rate by a steep 50 basis points (bps) to 6.00% caught much of the market off guard. While consensus estimates … [+5068 chars]｜分類：Fed / 利率｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "FEDS Note: The evolution of short-term wholesale funding used by U.S. GSIBs",
+        "summary": "Akos Horvath and Jay ImWe investigate the evolution of the short-term wholesale funding (STWF) of U.S. Global…",
+        "content": "December 15, 2026 The evolution of short-term wholesale funding used by U.S. GSIBs Akos Horvath and Jay Im 1. Introduction We investigate the evolution of the short-term wholesale funding (STWF) … [+33644 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
+        "affects_fcn": true,
+        "impact_score": 1
+      },
+      {
+        "title": "Aussie Dollar Sinks Below 65 US Cents To 13-Month Low As China Data Flops And Fed Rate Hike Sparks Safety Rush",
+        "summary": "The Australian dollar fell below US65¢ to its weakest level in 13 months as disappointing Chinese data, highe…",
+        "content": "The Australian dollar sank to its lowest level in more than a year on Tuesday, falling below 65 U.S. cents as weak Chinese economic data, a U.S. interest rate hike and a global flight to safety batte… [+2925 chars]｜分類：Fed / 利率｜解讀：利率壓力若下降，FCN 環境通常較有利",
+        "affects_fcn": true,
+        "impact_score": 1
+      },
+      {
+        "title": "Couple pulls plug on fundraiser after financial woes were exposed while begging for donations to fund Disney World trip",
+        "summary": "Wayne Bond launched a controversial online fundraiser Monday asking strangers for donations to take his wife…",
+        "content": "A Georgia couple that begged for donations to fund a Disney World trip has pulled the plug on its donation campaign after their financial woes got exposed. Wayne Bond, who has been working for AT&am… [+3562 chars]｜分類：通膨 / 就業｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "India produces just 1.6 tonnes of gold a year, compared with China's 370 tonnes, nearly 230 times India's output, while…",
+        "summary": "India imports between 650 and 800 tonnes of gold annually to meet approximately 98.5% of its requirements, wh…",
+        "content": "India is one of the leading consumers of gold in the world, yet when it comes to mining the precious metal it’s a different story. None of the 27 gold blocks auctioned by India since 2015 has started… [+6226 chars]｜分類：通膨 / 就業｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "Where Did Notre Dame's Cotton Bowl Tickets Go? Fans Are Looking for Answers",
+        "summary": "The majority of Notre Dame fans who were looking to get face value tickets to the Cotton Bowl struck out. A r…",
+        "content": "If you're a Notre Dame fan that has looked into heading to Arlington, Texas for the Cotton Bowl on New Year's Day, chances are pretty strong that you've come up empty so far on landing tickets. The … [+3934 chars]｜分類：通膨 / 就業｜解讀：影響有限",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "Amended College Sports Bill Passes House, Goes Back to Senate",
+        "summary": "The bill gave new restrictions on coaching buyouts and foreign athletes.",
+        "content": "For much of 2026, a colorful coalition has pushed a bill to restrict college athletes' pay and movement. The bill, called the Protect College Sports Act, was championed by Republicans like Texas gas … [+2803 chars]｜分類：通膨 / 就業｜解讀：影響有限",
+        "affects_fcn": false,
         "impact_score": 0
       }
     ],
     "ai_trend": [
       {
-        "title": "Cloudflare to supply CPU infrastructure in $8.6bn deal",
-        "summary": "Connectivity cloud company Cloudflare has entered into a seven-year agreement worth more than $8.6bn with an…",
-        "content": "Connectivity cloud company Cloudflare has entered into a seven-year agreement worth more than $8.6bn with an unnamed US-based AI company. The deal comprises a $7.9bn contract for CPU compute infrast… [+2536 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
+        "title": "withruntime 1.22.0",
+        "summary": "Runtime Cloud (withruntime.com): a cheaper, faster, and better cloud for everything your code and your AI age…",
+        "content": "A required part of this site couldnt load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a diffe… [+12 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
         "affects_fcn": false,
         "impact_score": 0
       },
       {
-        "title": "AI is speeding up but the firms that make it are seeing revenue slowing down—what gives?",
-        "summary": "Two years ago, AI researchers were worried that progress was hitting a plateau. Now they have the opposite co…",
-        "content": "AIs are increasingly being created by their predecessor models rather than humans, a precursor to what some call recursive self improvement (RSI). So can we prevent this next generation from spinning… [+4033 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
+        "title": "Pimalaya Ripped Out Its 4,000-Line Setup Wizard so Its Rust Terminal Email and Calendar Suite Could Go Stable",
+        "summary": "After 4,180-job crash tests and a benchmark win over notmuch on a million Enron emails, the open-source CLI f…",
+        "content": "TL;DR The Pimalaya suite of Rust command-line tools went stable together on November 26, 2026, shipping Himalaya for email, Neverest for syncing, Cardamum for contacts, Calendula for calendars, and … [+6143 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
         "affects_fcn": false,
         "impact_score": 0
       },
       {
-        "title": "arch-viewer added to PyPI",
-        "summary": "Architecture viewer and dependency-rules checker for Python and TypeScript code bases",
-        "content": "AI agents can't quietly break your architecture. You write down which parts of your code may import which. archview check reads the real imports and fails, with the file and the line, as soon as a … [+7533 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
+        "title": "Way faster lossless compression with LLMs",
+        "summary": "Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better resul…",
+        "content": "LLMs are excellent at compressing text data, but doing so has been prohibitively slow/costly. To remedy this, we built ilogs, which co-optimizes a small LM &amp; a compression engine for lossless te… [+22708 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
         "affects_fcn": false,
         "impact_score": 0
       },
       {
-        "title": "Show HN: CLI pomodoro timer for agents to set your focus",
-        "summary": "I needed a way for the AI to assign tasks to me and direct my focus, in between me assigning tasks to it.1. C…",
-        "content": "kettyl is a foreground focus timer for macOS and Linux. Start a session in a terminal and get notified when time is up. The optional menu bar or panel kettle shows progress and lets you control the s… [+14948 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
-        "affects_fcn": false,
-        "impact_score": 0
-      },
-      {
-        "title": "mindroom 2026.12.477",
+        "title": "mindroom 2026.12.499",
         "summary": "A universal interface for AI agents with persistent memory, where every conversation has a home",
         "content": "A required part of this site couldnt load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a diffe… [+12 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
         "affects_fcn": false,
         "impact_score": 0
       },
       {
-        "title": "alexein 0.3.10",
-        "summary": "Memory layer for your AI agents, your apps, and you. Python client for Alexein, with LangGraph, LangChain, Op…",
+        "title": "First-Year Digital Marketing Agency Benchmarks: The Reality of 2026 — Ritner Digital",
+        "summary": "What does a successful first-year marketing agency look like? Compare real 2026 agency results, SEO performan…",
+        "content": "An honest examination of first-year agency benchmarks, client acquisition, organic search performance and what other newly established marketing agencies reported achieving in 2026. Recently, I publ… [+50157 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
+        "affects_fcn": false,
+        "impact_score": 0
+      },
+      {
+        "title": "ueagentdevkit 0.14.2",
+        "summary": "An Unreal Engine development toolkit for AI agents.",
         "content": "A required part of this site couldnt load. This may be due to a browser extension, network issues, or browser settings. Please check your connection, disable any ad blockers, or try using a diffe… [+12 chars]｜分類：AI Agent｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
         "affects_fcn": false,
         "impact_score": 0
       },
       {
-        "title": "通吃Vera Rubin商機！「這大廠」水冷接頭出貨火力全開 目標價喊2745元",
-        "summary": "受惠AI伺服器水冷商機發酵，富世達水冷接頭出貨強勁，11月營收達17.28億元，連續四個月刷新歷史紀錄。法人看好第4季業績續創佳績，加上自動化生產優化及太空零滴漏快接頭潛力，維持買進評等。",
-        "content": "If you click 'Accept all', we and our partners, including 252 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use … [+1045 chars]｜分類：AI 基礎設施｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
+        "title": "Technology is transforming warfare at a bewildering pace. We're doomed if we let Russia out-invent us: LOUIS MOSLEY",
+        "summary": "In May 1915, this newspaper's founder, Lord Northcliffe, faced calls for his arrest when he exposed the faili…",
+        "content": "In May 1915, this newspaper's founder, Lord Northcliffe, faced calls for his arrest when he exposed the supply failings that had left British troops brutally outgunned on the Western Front. Amid fur… [+8504 chars]｜分類：AI 基礎設施｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
         "affects_fcn": false,
         "impact_score": 0
       },
       {
-        "title": "第一波赚到钱的OPC，早就不玩单人模式了",
-        "summary": "从“一个人干掉一个团队”到更现实的生意逻辑 撰文 | 刘思洁 编辑 | 张薇 封面设计|曲枚 刘小排的电脑，日常会在后台跑着一个程序——扫描那些全世界范围内不为人知、但很赚钱的产品。 这是一件听起来并不“AI创业者标准…",
-        "content": "...｜分類：AI 基礎設施｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
+        "title": "Top California Dem gives strongest hint yet he’ll run for prez: ‘Next New Deal’",
+        "summary": "The congressman teased two rallies scheduled for next month, fueling speculation that he could launch his pre…",
+        "content": "Run, Ro, run? California Rep. Ro Khanna is fueling speculation that he could launch his presidential campaign next month with two looming events potentially challenging Gov. Gavin Newsom for the 202… [+4471 chars]｜分類：AI 基礎設施｜解讀：影響有限｜FCN Pool：未直接命中｜建議：持續觀察",
         "affects_fcn": false,
         "impact_score": 0
       }
@@ -254,28 +254,28 @@
         "impact_score": 1
       },
       {
-        "title": "VIX：24.61（+1.36）",
+        "title": "VIX：25.40（+0.79）",
         "summary": "VIX 上升代表 FCN 敲入風險上升。",
         "content": "VIX 是你每日要看的核心指標。",
         "affects_fcn": true,
         "impact_score": -2
       },
       {
-        "title": "10Y / 20Y：4.86%（-0.02%） / 5.28%（-0.02%）",
+        "title": "10Y / 20Y：4.84%（-0.02%） / 5.27%（-0.01%）",
         "summary": "中長期利率上升會壓抑科技估值。",
         "content": "科技與 AI 核心股會受中長債殖利率影響。",
         "affects_fcn": true,
         "impact_score": -1
       },
       {
-        "title": "油價 / 黃金：84.21（+0.63） / N/A",
+        "title": "油價 / 黃金：77.73（-1.46） / N/A",
         "summary": "油價與黃金反映通膨與避險情緒。",
         "content": "若兩者同步走升，通常代表市場更保守。",
         "affects_fcn": true,
         "impact_score": -1
       },
       {
-        "title": "失業率：4.00%（-0.10%）｜S&P500：6893.46（-91.12）",
+        "title": "失業率：4.00%（-0.10%）｜S&P500：6974.08（+80.62）",
         "summary": "就業與股市穩定度共同反映風險偏好。",
         "content": "若就業惡化且股市回落，FCN 需更保守。",
         "affects_fcn": true,
@@ -310,7 +310,7 @@
     },
     {
       "label": "總經環境",
-      "text": "總經壓力偏高，建議降低進攻型 FCN。"
+      "text": "總經環境中性，FCN 可做但需偏保守，優先核心股。"
     },
     {
       "label": "今日推薦",
@@ -330,12 +330,12 @@
     },
     {
       "label": "VIX 壓力",
-      "value": 49,
+      "value": 50,
       "type": "watch"
     },
     {
       "label": "AI 核心股安全度",
-      "value": 45,
+      "value": 62,
       "type": "watch"
     }
   ],
@@ -687,14 +687,25 @@
   },
   "scenario_suggestions": [
     {
-      "name": "避險觀望",
+      "name": "穩定收息",
       "targets": [
+        "TSM",
         "MSFT",
         "UNH"
       ],
       "eki": "80%–85%",
-      "tenor": "短中期",
-      "goal": "只保留低波動核心"
+      "tenor": "6–12個月",
+      "goal": "防守優先"
+    },
+    {
+      "name": "平衡收益",
+      "targets": [
+        "NVDA",
+        "AVGO"
+      ],
+      "eki": "75%–80%",
+      "tenor": "3–6個月",
+      "goal": "只留主力池"
     }
   ]
 }
