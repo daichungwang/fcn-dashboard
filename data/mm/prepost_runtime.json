@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:10:06+08:00",
+  "generated_at": "2026-12-22T06:11:18+08:00",
   "source": "scripts/runtime/update_prepost_runtime.py",
   "version": "v1_prepost_runtime",
   "timezone": "Asia/Taipei",
@@ -15,7 +15,7 @@
       "change_active": -0.1603,
       "change_active_pct": -1.298,
       "previous_close": 12.35,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "AAPL": {
@@ -28,7 +28,7 @@
       "change_active": 4.49,
       "change_active_pct": 1.3293,
       "previous_close": 337.76,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "ALAB": {
@@ -41,46 +41,46 @@
       "change_active": -18.76,
       "change_active_pct": -7.7965,
       "previous_close": 240.62,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "AMAT": {
       "symbol": "AMAT",
       "price_regular": 317.75,
       "price_pre": null,
-      "price_post": 314.4849,
-      "price_active": 314.4849,
+      "price_post": 314.44,
+      "price_active": 314.44,
       "session": "post_market",
-      "change_active": -13.7751,
-      "change_active_pct": -4.1964,
+      "change_active": -13.82,
+      "change_active_pct": -4.2101,
       "previous_close": 328.26,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "AMD": {
       "symbol": "AMD",
       "price_regular": 504.94,
       "price_pre": null,
-      "price_post": 500.15,
-      "price_active": 500.15,
+      "price_post": 500.0,
+      "price_active": 500.0,
       "session": "post_market",
-      "change_active": -12.69,
-      "change_active_pct": -2.4745,
+      "change_active": -12.84,
+      "change_active_pct": -2.5037,
       "previous_close": 512.84,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "AMZN": {
       "symbol": "AMZN",
       "price_regular": 269.62,
       "price_pre": null,
-      "price_post": 268.811,
-      "price_active": 268.811,
+      "price_post": 268.8101,
+      "price_active": 268.8101,
       "session": "post_market",
-      "change_active": 4.431,
-      "change_active_pct": 1.676,
+      "change_active": 4.4301,
+      "change_active_pct": 1.6757,
       "previous_close": 264.38,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "ANET": {
@@ -93,20 +93,20 @@
       "change_active": 4.01,
       "change_active_pct": 1.7728,
       "previous_close": 226.2,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "APLD": {
       "symbol": "APLD",
       "price_regular": 11.38,
       "price_pre": null,
-      "price_post": 11.381,
-      "price_active": 11.381,
+      "price_post": 11.3903,
+      "price_active": 11.3903,
       "session": "post_market",
-      "change_active": -0.889,
-      "change_active_pct": -7.2453,
+      "change_active": -0.8797,
+      "change_active_pct": -7.1695,
       "previous_close": 12.27,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "ARM": {
@@ -119,33 +119,33 @@
       "change_active": 0.85,
       "change_active_pct": 0.4353,
       "previous_close": 195.25,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "ASML": {
       "symbol": "ASML",
       "price_regular": 1408.56,
       "price_pre": null,
-      "price_post": 1398.5164,
-      "price_active": 1398.5164,
+      "price_post": 1400.88,
+      "price_active": 1400.88,
       "session": "post_market",
-      "change_active": -35.9136,
-      "change_active_pct": -2.5037,
+      "change_active": -33.55,
+      "change_active_pct": -2.3389,
       "previous_close": 1434.43,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "AVGO": {
       "symbol": "AVGO",
       "price_regular": 399.79,
       "price_pre": null,
-      "price_post": 396.5758,
-      "price_active": 396.5758,
+      "price_post": 396.5695,
+      "price_active": 396.5695,
       "session": "post_market",
-      "change_active": 6.2458,
-      "change_active_pct": 1.6001,
+      "change_active": 6.2395,
+      "change_active_pct": 1.5985,
       "previous_close": 390.33,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "BE": {
@@ -158,7 +158,7 @@
       "change_active": -2.98,
       "change_active_pct": -1.3999,
       "previous_close": 212.87,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "BTDR": {
@@ -171,20 +171,20 @@
       "change_active": -0.3,
       "change_active_pct": -8.7464,
       "previous_close": 3.43,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "CCL": {
       "symbol": "CCL",
       "price_regular": 31.09,
       "price_pre": null,
-      "price_post": 31.12,
-      "price_active": 31.12,
+      "price_post": 31.11,
+      "price_active": 31.11,
       "session": "post_market",
-      "change_active": -0.13,
-      "change_active_pct": -0.416,
+      "change_active": -0.14,
+      "change_active_pct": -0.448,
       "previous_close": 31.25,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "CEG": {
@@ -197,7 +197,7 @@
       "change_active": 7.3738,
       "change_active_pct": 2.6944,
       "previous_close": 273.67,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "CIEN": {
@@ -210,20 +210,20 @@
       "change_active": 0.25,
       "change_active_pct": 0.0852,
       "previous_close": 293.31,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "CLSK": {
       "symbol": "CLSK",
       "price_regular": 5.11,
       "price_pre": null,
-      "price_post": 5.1202,
-      "price_active": 5.1202,
+      "price_post": 5.13,
+      "price_active": 5.13,
       "session": "post_market",
-      "change_active": -0.3798,
-      "change_active_pct": -6.9055,
+      "change_active": -0.37,
+      "change_active_pct": -6.7273,
       "previous_close": 5.5,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "COHR": {
@@ -236,7 +236,7 @@
       "change_active": -10.54,
       "change_active_pct": -3.5931,
       "previous_close": 293.34,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "COIN": {
@@ -249,20 +249,20 @@
       "change_active": 3.59,
       "change_active_pct": 3.8326,
       "previous_close": 93.67,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "CORZ": {
       "symbol": "CORZ",
       "price_regular": 11.32,
       "price_pre": null,
-      "price_post": 11.32,
-      "price_active": 11.32,
+      "price_post": 11.3574,
+      "price_active": 11.3574,
       "session": "post_market",
-      "change_active": -0.64,
-      "change_active_pct": -5.3512,
+      "change_active": -0.6026,
+      "change_active_pct": -5.0385,
       "previous_close": 11.96,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "COST": {
@@ -275,20 +275,20 @@
       "change_active": -6.1001,
       "change_active_pct": -0.586,
       "previous_close": 1041.02,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "CRDO": {
       "symbol": "CRDO",
       "price_regular": 100.83,
       "price_pre": null,
-      "price_post": 99.1,
-      "price_active": 99.1,
+      "price_post": 99.6,
+      "price_active": 99.6,
       "session": "post_market",
-      "change_active": -3.31,
-      "change_active_pct": -3.2321,
+      "change_active": -2.81,
+      "change_active_pct": -2.7439,
       "previous_close": 102.41,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "EL": {
@@ -301,7 +301,7 @@
       "change_active": -3.3,
       "change_active_pct": -3.0661,
       "previous_close": 107.63,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "ETN": {
@@ -314,7 +314,7 @@
       "change_active": 1.66,
       "change_active_pct": 0.495,
       "previous_close": 335.34,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "GLW": {
@@ -327,20 +327,20 @@
       "change_active": -1.43,
       "change_active_pct": -1.2811,
       "previous_close": 111.62,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "GOOG": {
       "symbol": "GOOG",
       "price_regular": 285.87,
       "price_pre": null,
-      "price_post": 286.25,
-      "price_active": 286.25,
+      "price_post": 286.365,
+      "price_active": 286.365,
       "session": "post_market",
-      "change_active": 7.64,
-      "change_active_pct": 2.7422,
+      "change_active": 7.755,
+      "change_active_pct": 2.7835,
       "previous_close": 278.61,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "HIVE": {
@@ -353,7 +353,7 @@
       "change_active": -0.11,
       "change_active_pct": -6.962,
       "previous_close": 1.58,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "IBM": {
@@ -366,20 +366,20 @@
       "change_active": 4.12,
       "change_active_pct": 1.4896,
       "previous_close": 276.58,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "INTC": {
       "symbol": "INTC",
       "price_regular": 59.2,
       "price_pre": null,
-      "price_post": 58.58,
-      "price_active": 58.58,
+      "price_post": 58.536,
+      "price_active": 58.536,
       "session": "post_market",
-      "change_active": -0.22,
-      "change_active_pct": -0.3741,
+      "change_active": -0.264,
+      "change_active_pct": -0.449,
       "previous_close": 58.8,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "IREN": {
@@ -392,7 +392,7 @@
       "change_active": -0.63,
       "change_active_pct": -4.4429,
       "previous_close": 14.18,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "LITE": {
@@ -405,7 +405,7 @@
       "change_active": -6.17,
       "change_active_pct": -0.8927,
       "previous_close": 691.19,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "LQD": {
@@ -418,7 +418,7 @@
       "change_active": -0.23,
       "change_active_pct": -0.2229,
       "previous_close": 103.2,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "LVS": {
@@ -431,7 +431,7 @@
       "change_active": 0.28,
       "change_active_pct": 0.7937,
       "previous_close": 35.28,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "META": {
@@ -444,46 +444,46 @@
       "change_active": 10.2164,
       "change_active_pct": 1.434,
       "previous_close": 712.46,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "MRVL": {
       "symbol": "MRVL",
       "price_regular": 174.9,
       "price_pre": null,
-      "price_post": 173.1821,
-      "price_active": 173.1821,
+      "price_post": 173.33,
+      "price_active": 173.33,
       "session": "post_market",
-      "change_active": -2.0179,
-      "change_active_pct": -1.1518,
+      "change_active": -1.87,
+      "change_active_pct": -1.0674,
       "previous_close": 175.2,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "MSFT": {
       "symbol": "MSFT",
       "price_regular": 458.76,
       "price_pre": null,
-      "price_post": 460.08,
-      "price_active": 460.08,
+      "price_post": 460.0575,
+      "price_active": 460.0575,
       "session": "post_market",
-      "change_active": 7.93,
-      "change_active_pct": 1.7538,
+      "change_active": 7.9075,
+      "change_active_pct": 1.7489,
       "previous_close": 452.15,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "MU": {
       "symbol": "MU",
       "price_regular": 800.0,
       "price_pre": null,
-      "price_post": 797.6304,
-      "price_active": 797.6304,
+      "price_post": 797.17,
+      "price_active": 797.17,
       "session": "post_market",
-      "change_active": -8.7396,
-      "change_active_pct": -1.0838,
+      "change_active": -9.2,
+      "change_active_pct": -1.1409,
       "previous_close": 806.37,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "NKE": {
@@ -496,7 +496,7 @@
       "change_active": 0.5503,
       "change_active_pct": 1.7332,
       "previous_close": 31.75,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "NVDA": {
@@ -509,7 +509,7 @@
       "change_active": 0.18,
       "change_active_pct": 0.1275,
       "previous_close": 141.22,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "ON": {
@@ -522,20 +522,20 @@
       "change_active": -0.65,
       "change_active_pct": -0.9053,
       "previous_close": 71.8,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "ORCL": {
       "symbol": "ORCL",
       "price_regular": 120.98,
       "price_pre": null,
-      "price_post": 120.76,
-      "price_active": 120.76,
+      "price_post": 120.8251,
+      "price_active": 120.8251,
       "session": "post_market",
-      "change_active": 0.3,
-      "change_active_pct": 0.249,
+      "change_active": 0.3651,
+      "change_active_pct": 0.3031,
       "previous_close": 120.46,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "PLTR": {
@@ -548,7 +548,7 @@
       "change_active": 1.99,
       "change_active_pct": 0.9742,
       "previous_close": 204.26,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "PWR": {
@@ -561,7 +561,7 @@
       "change_active": 4.63,
       "change_active_pct": 0.7036,
       "previous_close": 658.01,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "QCOM": {
@@ -574,7 +574,7 @@
       "change_active": -4.94,
       "change_active_pct": -2.9257,
       "previous_close": 168.85,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "REGN": {
@@ -587,7 +587,7 @@
       "change_active": -0.04,
       "change_active_pct": -0.0039,
       "previous_close": 1029.9,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "RIOT": {
@@ -600,7 +600,7 @@
       "change_active": -0.83,
       "change_active_pct": -4.5133,
       "previous_close": 18.39,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "SIMO": {
@@ -613,20 +613,20 @@
       "change_active": -0.4,
       "change_active_pct": -0.2463,
       "previous_close": 162.4,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "SNDK": {
       "symbol": "SNDK",
       "price_regular": 91.85,
       "price_pre": null,
-      "price_post": 91.31,
-      "price_active": 91.31,
+      "price_post": 91.28,
+      "price_active": 91.28,
       "session": "post_market",
-      "change_active": -1.01,
-      "change_active_pct": -1.094,
+      "change_active": -1.04,
+      "change_active_pct": -1.1265,
       "previous_close": 92.32,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "SNPS": {
@@ -639,7 +639,7 @@
       "change_active": -8.25,
       "change_active_pct": -1.7156,
       "previous_close": 480.88,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "SOFI": {
@@ -652,7 +652,7 @@
       "change_active": -0.08,
       "change_active_pct": -0.6093,
       "previous_close": 13.13,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "SOXX": {
@@ -665,7 +665,7 @@
       "change_active": -2.3849,
       "change_active_pct": -1.6034,
       "previous_close": 148.74,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "SPCS": {
@@ -678,20 +678,20 @@
       "change_active": null,
       "change_active_pct": null,
       "previous_close": null,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": "yfinance_fast_info_error: 'currentTradingPeriod'"
     },
     "SPCX": {
       "symbol": "SPCX",
       "price_regular": 151.77,
       "price_pre": null,
-      "price_post": 152.9566,
-      "price_active": 152.9566,
+      "price_post": 152.97,
+      "price_active": 152.97,
       "session": "post_market",
-      "change_active": -1.0434,
-      "change_active_pct": -0.6775,
+      "change_active": -1.03,
+      "change_active_pct": -0.6688,
       "previous_close": 154.0,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "TGT": {
@@ -704,20 +704,20 @@
       "change_active": -7.33,
       "change_active_pct": -4.3937,
       "previous_close": 166.83,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "TSLA": {
       "symbol": "TSLA",
       "price_regular": 391.54,
       "price_pre": null,
-      "price_post": 391.5703,
-      "price_active": 391.5703,
+      "price_post": 391.4648,
+      "price_active": 391.4648,
       "session": "post_market",
-      "change_active": -1.7597,
-      "change_active_pct": -0.4474,
+      "change_active": -1.8652,
+      "change_active_pct": -0.4742,
       "previous_close": 393.33,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "TSM": {
@@ -730,7 +730,7 @@
       "change_active": 1.79,
       "change_active_pct": 0.5041,
       "previous_close": 355.06,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "UNH": {
@@ -743,7 +743,7 @@
       "change_active": 1.04,
       "change_active_pct": 0.2995,
       "previous_close": 347.28,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     },
     "VRT": {
@@ -756,7 +756,7 @@
       "change_active": 3.3,
       "change_active_pct": 1.7205,
       "previous_close": 191.81,
-      "updated_at": "2026-12-22T06:10:06+08:00",
+      "updated_at": "2026-12-22T06:11:18+08:00",
       "data_warning": null
     }
   }
