@@ -7327,5 +7327,115 @@
         "first_hit_time": ""
       }
     }
+  },
+  {
+    "date": "2026-12-18",
+    "fcn_id": "FCN059T 富邦",
+    "basket": [
+      "ARM",
+      "AVGO",
+      "NVDA",
+      "TSM"
+    ],
+    "tenor": 9,
+    "rate": 20.004,
+    "autocall": 100,
+    "strike": 57.16,
+    "ki": 55,
+    "eki": true,
+    "bank": "高盛股權",
+    "has_position": true,
+    "amt": 50000,
+    "currency": "USD",
+    "status": "active",
+    "tw_bank": "富邦",
+    "created_time": "2026-12-18T16:30",
+    "entry_time": "2026-12-18T16:30",
+    "exit_time": "",
+    "decision_flag": "manual",
+    "is_portfolio": true,
+    "note": "標的價格=VWAP",
+    "entry_prices": {
+      "ARM": 191.8705,
+      "AVGO": 389.1453,
+      "NVDA": 138.0719,
+      "TSM": 354.126
+    },
+    "maturity_time": "",
+    "has_ki_breach": false,
+    "first_ki_breach_time": "",
+    "early_exit_record": {
+      "ARM": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "AVGO": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "NVDA": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "TSM": {
+        "hit": false,
+        "first_hit_time": ""
+      }
+    }
+  },
+  {
+    "date": "2026-12-18",
+    "fcn_id": "FCN059T 睿睿",
+    "basket": [
+      "ARM",
+      "AVGO",
+      "NVDA",
+      "TSM"
+    ],
+    "tenor": 9,
+    "rate": 20.004,
+    "autocall": 100,
+    "strike": 57.16,
+    "ki": 55,
+    "eki": true,
+    "bank": "高盛股權",
+    "has_position": true,
+    "amt": 10000,
+    "currency": "USD",
+    "status": "active",
+    "tw_bank": "富邦",
+    "created_time": "2026-12-18T16:30",
+    "entry_time": "2026-12-18T16:30",
+    "exit_time": "",
+    "decision_flag": "manual",
+    "is_portfolio": true,
+    "note": "標的價格=VWAP",
+    "entry_prices": {
+      "ARM": 191.8705,
+      "AVGO": 389.1453,
+      "NVDA": 138.0719,
+      "TSM": 354.126
+    },
+    "maturity_time": "",
+    "has_ki_breach": false,
+    "first_ki_breach_time": "",
+    "early_exit_record": {
+      "ARM": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "AVGO": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "NVDA": {
+        "hit": false,
+        "first_hit_time": ""
+      },
+      "TSM": {
+        "hit": false,
+        "first_hit_time": ""
+      }
+    }
   }
 ]
