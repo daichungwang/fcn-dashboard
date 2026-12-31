@@ -887,7 +887,7 @@
 
   const FCN_CAP_EXCEPTIONS = {
     NVDA: 700000,
-    TSM: 700000,
+    TSM: 1000000,
     SMH: 700000,
     GOOG: 700000
   };
