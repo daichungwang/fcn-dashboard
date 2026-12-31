@@ -1,8 +1,8 @@
 (function(){
   if(window.MMM2CashflowEngine) return;
 
-  const TARGET_BANK_WAN={"富邦":110,"永豐":40};
-  const TOTAL_TARGET_WAN=150;
+  const TARGET_BANK_WAN={"富邦":130,"永豐":30};
+  const TOTAL_TARGET_WAN=160;
   const STRATEGY_TARGETS={'長期穩定現金流':40,'合理投資型':30,'積極單':20,'短期投機單':10};
   const SHORT={'短期投機單':'投機單','積極單':'積極單','長期穩定現金流':'現金流','合理投資型':'合理單'};
   const BANK_RULES={'永豐':{min:3,max:3,priority:1},'富邦':{min:1,max:3,priority:2}};

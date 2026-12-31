@@ -40,7 +40,7 @@ function computeB1(pool) {
 }
 
 function computeB2(pool) {
-  const total_capital = 1200000;
+  const total_capital = 1600000;
   const invested = pool.reduce((s, f) => s + (f.amount || 0), 0);
   const available = total_capital - invested;
   const ratio = invested / total_capital;

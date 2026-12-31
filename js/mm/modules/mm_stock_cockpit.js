@@ -909,7 +909,7 @@
     return `USD ${n.toLocaleString(undefined, { minimumFractionDigits: digits, maximumFractionDigits: digits })}`;
   }
 
-  const FCN_TOTAL_BUDGET_USD = 1200000;
+  const FCN_TOTAL_BUDGET_USD = 1600000;
   const DAILY_ORDER_BUCKETS = [0, 10000, 20000, 30000, 50000];
 
   function isActiveFcn(row) {
